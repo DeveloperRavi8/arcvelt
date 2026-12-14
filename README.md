@@ -19,6 +19,7 @@ Free for 2 agent accounts. Arcvelt Pro has no limit. You bring your own agent su
 - [The agents it runs](https://arcvelt.com/agents)
 - [Features](https://arcvelt.com/features)
 - [What to do at a Claude Code usage limit](https://arcvelt.com/guides/claude-code-usage-limit)
+- [Keep a HANDOFF.md so another agent can continue the task](https://arcvelt.com/guides/handoff-md)
 - [Download](https://arcvelt.com/download?utm_source=github&utm_medium=readme)
 
 Arcvelt is closed source. For bugs and requests, open an issue here or [contact us](https://arcvelt.com/contact).
